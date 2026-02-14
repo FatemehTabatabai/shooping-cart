@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>shooping-cart</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body class="bg-background-100 p-5 h-screen">
+    <div class="bg-background-200 h-full rounded-[10px]">
+      <div class="flex justify-between p-4">
+        <h1 class="text-text-100 font-bold text-[19px]">Shopping Cart</h1>
+        <span class="text-text-200">3 items</span>
+      </div>
+      <hr class="m-2 text-text-200" />
+      <div class="bg-background-300 border-[#334155] border m-3">
+        <div class="flex m-3">
+          <img
+            class="w-[60px] h-[60px]"
+            src="./public/photo-1505740420928-5e560c06d30e.jfif"
+            alt=""
+          />
+          <p>Wireless Headphones</p>
+        </div>
+        <div
+          class="bg-[#1e293b] border border-[#334155] w-[106px] h-[37px] rounded-[4px] m-3"
+        >
+          <div class="flex justify-between p-1">
+            <button class="bg-[#3b82f6] w-[28px] h-[28px] rounded-[5px] text-[#ffff]">-</button> <span class="text-[#ffff]">1</span>
+            <button class="bg-[#3b82f6] w-[28px] h-[28px] rounded-[5px] text-[#ffff]">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
